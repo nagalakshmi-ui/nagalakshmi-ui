@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Guntupalli Naga Lakshmi 👋
 
-<!--
-**nagalakshmi-ui/nagalakshmi-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer focused on building scalable, responsive, and modern web applications using React.js, TypeScript, Tailwind CSS, and Vite.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+- React.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- Vite
+- REST APIs
+- Git & GitHub
+- Responsive Design
+- State Management
+
+---
+
+## 💼 Current Experience
+
+Associate Developer at Shanvix Consultancy and Services LLP
+
+Working on enterprise-level frontend applications including:
+- ELOG Systems
+- Document Management Systems (DMS)
+- Learning Management Systems (LMS)
+- Workflow & Approval Platforms
+
+Focused on:
+- Scalable UI Architecture
+- API Integration
+- Responsive Frontend Systems
+- Reusable Component Design
+- Frontend Performance Optimization
+
+---
+
+## 📌 Featured Project
+
+### Frontend Developer Portfolio
+Modern developer portfolio built using React.js, TypeScript, Tailwind CSS, and Vite.
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: www.linkedin.com/in/nagalakshmi-frontend
+- Location: Hyderabad, India
